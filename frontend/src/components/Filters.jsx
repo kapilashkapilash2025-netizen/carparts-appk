@@ -8,7 +8,6 @@ export default function Filters({
       display: "flex",
       gap: 12,
       alignItems: "center",
-      marginTop: 12,
       flexWrap: "wrap"
     }}>
       <label>

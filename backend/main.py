@@ -4,7 +4,7 @@ from typing import List, Dict, Any, Tuple, Callable
 import inspect
 
 from fastapi import FastAPI, Query
-from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.cors  import CORSMiddleware
 
 from backend.models import PartItem, SearchResponse
 
